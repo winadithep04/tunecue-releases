@@ -6,19 +6,19 @@
     <description>Stage MIDI control for Auto-Tune in UAD Console</description>
     <language>en</language>
     <item>
-      <title>Version 0.3.1</title>
-      <pubDate>Fri, 25 Sep 2026 12:04:14 +0000</pubDate>
-      <sparkle:version>0.3.1</sparkle:version>
-      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <title>Version 0.4.0</title>
+      <pubDate>Thu, 03 Dec 2026 10:50:47 +0000</pubDate>
+      <sparkle:version>0.4.0</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
         <h3>What changed</h3>
-        <p>The iPad remote now notices when the Mac has gone and says so on one STATUS button, instead of staying green; it reconnects by itself once the Remote's address can be reached again. Switching setlist no longer restarts the engine. Stage shows when a change is pending, confirmed, or unsuccessful, and a tile lights when Console confirms the change. A new header puts the Setup's name and recent files in one place, with Settings behind the gear. On Mappings and Cues the ↻ turns on its own and the controls beside it stay put. Fixed an issue after MIDI Learn that left app/Remote and MIDI commands using separate engine queues. Save refuses a rig that would not open again. Backups get names of their own and are kept per kind and per Setup. New log entries carry the time and no longer include the Remote PIN; support packages redact sensitive information.</p>
+        <p>Run several Auto-Tunes at once. The new Auto-Tunes page finds every Auto-Tune in Console by itself and names each after its Console channel. On Stage, choose which one you control, or All. The new Auto-Tune Bar floats over Console with a card for each one, horizontal or vertical. BYPASS now uses Auto-Tune's own Master Bypass. Cues can load, bypass or keep each Auto-Tune. TuneCue also reminds you to switch Auto Key off after a fresh load. Pages carry less text and fewer buttons.</p>
       ]]></description>
-      <enclosure url="https://github.com/winadithep04/tunecue-releases/releases/download/v0.3.1/TuneCue-0.3.1.pkg"
+      <enclosure url="https://github.com/winadithep04/tunecue-releases/releases/download/v0.4.0/TuneCue-0.4.0.pkg"
                  sparkle:installationType="package"
                  type="application/octet-stream"
-                 sparkle:edSignature="wKLEz2/RdGWsoOMyMvZ3A3rcNvfHdueHExhhSAlfMrJVygywPTu/PtjywFtkoZ0AETpmBaqtGWJ5BbpRjbjNDQ==" length="48017496" />
+                 sparkle:edSignature="McoioKRs/KXq0bl0nmDq2vp7VQ5BzxMx+PfUM6tSCRFmMgDCO61zGgjtC7he4FMtCYWJYav/T+vx6x5TmesABA==" length="48768953" />
     </item>
   </channel>
 </rss>
