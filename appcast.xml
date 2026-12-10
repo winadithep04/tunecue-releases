@@ -6,19 +6,19 @@
     <description>Stage MIDI control for Auto-Tune in UAD Console</description>
     <language>en</language>
     <item>
-      <title>Version 0.4.0</title>
-      <pubDate>Thu, 03 Dec 2026 10:50:47 +0000</pubDate>
-      <sparkle:version>0.4.0</sparkle:version>
-      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <title>Version 0.4.1</title>
+      <pubDate>Thu, 10 Dec 2026 13:28:22 +0000</pubDate>
+      <sparkle:version>0.4.1</sparkle:version>
+      <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
         <h3>What changed</h3>
-        <p>Run several Auto-Tunes at once. The new Auto-Tunes page finds every Auto-Tune in Console by itself and names each after its Console channel. On Stage, choose which one you control, or All. The new Auto-Tune Bar floats over Console with a card for each one, horizontal or vertical. BYPASS now uses Auto-Tune's own Master Bypass. Cues can load, bypass or keep each Auto-Tune. TuneCue also reminds you to switch Auto Key off after a fresh load. Pages carry less text and fewer buttons.</p>
+        <p>Your own Auto-Tune presets now travel inside exported .tunecue files. New File → Export All Setups / Import All Setups. Settings redesigned with tabs; Mappings easier to read. Updates install even with Settings open. Signed in with another account than the licence owner, TuneCue runs as Lite.</p>
       ]]></description>
-      <enclosure url="https://github.com/winadithep04/tunecue-releases/releases/download/v0.4.0/TuneCue-0.4.0.pkg"
+      <enclosure url="https://github.com/winadithep04/tunecue-releases/releases/download/v0.4.1/TuneCue-0.4.1.pkg"
                  sparkle:installationType="package"
                  type="application/octet-stream"
-                 sparkle:edSignature="McoioKRs/KXq0bl0nmDq2vp7VQ5BzxMx+PfUM6tSCRFmMgDCO61zGgjtC7he4FMtCYWJYav/T+vx6x5TmesABA==" length="48768953" />
+                 sparkle:edSignature="xcbEiEPIDOSeOciKobntZ0KrYHMMINF9CeSe2g01sEWua0rVk5L/iofG5Cyd9QrKUhCl+kXaqgeV1HxLda2qAg==" length="48840086" />
     </item>
   </channel>
 </rss>
