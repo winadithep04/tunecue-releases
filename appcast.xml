@@ -6,19 +6,19 @@
     <description>Stage MIDI control for Auto-Tune in UAD Console</description>
     <language>en</language>
     <item>
-      <title>Version 0.4.1</title>
-      <pubDate>Thu, 10 Dec 2026 13:28:22 +0000</pubDate>
-      <sparkle:version>0.4.1</sparkle:version>
-      <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+      <title>Version 1.0.0</title>
+      <pubDate>Wed, 23 Dec 2026 22:00:10 +0000</pubDate>
+      <sparkle:version>1000099</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
         <h3>What changed</h3>
-        <p>Your own Auto-Tune presets now travel inside exported .tunecue files. New File → Export All Setups / Import All Setups. Settings redesigned with tabs; Mappings easier to read. Updates install even with Settings open. Signed in with another account than the licence owner, TuneCue runs as Lite.</p>
+        <p>Glance, Control and Trio stage views, Save to TuneCue, and a redesigned app. When you release a Mac, its Pro features now stop at its next licence check.</p>
       ]]></description>
-      <enclosure url="https://github.com/winadithep04/tunecue-releases/releases/download/v0.4.1/TuneCue-0.4.1.pkg"
+      <enclosure url="https://github.com/winadithep04/tunecue-releases/releases/download/v1.0.0/TuneCue-1.0.0.pkg"
                  sparkle:installationType="package"
                  type="application/octet-stream"
-                 sparkle:edSignature="xcbEiEPIDOSeOciKobntZ0KrYHMMINF9CeSe2g01sEWua0rVk5L/iofG5Cyd9QrKUhCl+kXaqgeV1HxLda2qAg==" length="48840086" />
+                 sparkle:edSignature="yrpYjs1KTd/14rf940Qnl17A+VIgGb8TLW+TFzmYjOZuwKt50Hn9JFcYGI7WAYIjPP/Aam1l27Ln7fJNrLdaDg==" length="49311860" />
     </item>
   </channel>
 </rss>
